@@ -1,0 +1,31 @@
+name: JArmazem
+main: com.github.jpmcodes.armazem.JArmazemPlugin
+version: 1.0.0
+author: JPMCodes
+
+depend:
+  - Vault
+  - PlotSquared
+
+commands:
+  armazem:
+    description: Comando do armazém de colheitas
+    usage: /armazem [add|remove|reload] [player]
+    aliases: [farm, deposito, storage]
+
+permissions:
+  armazem.usar:
+    description: Abre o armazém
+    default: true
+  armazem.add:
+    description: Adiciona amigos no armazém
+    default: true
+  armazem.remove:
+    description: Remove amigos do armazém
+    default: true
+  armazem.vendertudo:
+    description: Vende todos os itens do armazém
+    default: true
+  armazem.reload:
+    description: Recarrega o plugin
+    default: op

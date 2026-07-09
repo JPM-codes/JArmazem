@@ -1,0 +1,111 @@
+# =============================================
+#   JArmazem - Plugin de Armazém de Colheitas
+#   by JPMCodes | Raizlandia 1.5.2
+# =============================================
+
+database:
+  host: 'localhost'
+  port: 3306
+  database: 'raizlandia'
+  username: 'root'
+  password: ''
+
+armazem:
+  title: '&7Armazem &f{player}'
+  size: 6
+
+  # Comando de acesso
+  comando:
+    nome: 'armazem'
+    aliases: ['farm', 'deposito', 'storage']
+    permissao: 'armazem.usar'
+
+  # Mensagens
+  mensagens:
+    sem-permissao: '&cVocê não tem permissão para usar o armazém.'
+    sem-permissao-vendertudo: '&cVocê não tem permissão para vender todo o armazém.'
+    sem-permissao-add: '&cVocê não tem permissão para adicionar amigos.'
+    sem-permissao-remove: '&cVocê não tem permissão para remover amigos.'
+    sem-permissao-reload: '&cVocê não tem permissão para recarregar o plugin.'
+    plot-invalida: '&cVocê não está em um terreno!'
+    plot-dono: '&cVocê não é dono ou amigo deste terreno!'
+    armazem-vazio: '&eSeu armazém está vazio.'
+    inventario-cheio: '&cSeu inventário está cheio!'
+    coletado: '&aVocê coletou &f{quantidade}x {item} &ado armazém!'
+    item-vendido: '&aVocê vendeu &f{quantidade}x {item} &apor &f${valor}&a!'
+    tudo-vendido: '&aVocê vendeu tudo por &f${total}&a!'
+    nao-tem-preco: '&cEste item não possui preço configurado.'
+    player-nao-encontrado: '&cJogador &f{player} &cnão encontrado.'
+    amigo-ja-adicionado: '&c{player} já é seu amigo no armazém.'
+    amigo-adicionado: '&aVocê adicionou &f{player} &acomo amigo do armazém.'
+    amigo-nao-existe: '&c{player} não é seu amigo no armazém.'
+    amigo-removido: '&aVocê removeu &f{player} &ado armazém.'
+    reload-sucesso: '&aJArmazem recarregado com sucesso.'
+    help:
+      - ' &7JArmazem &f- Comandos'
+      - ''
+      - ' &e/armazem &7- Abre seu armazém.'
+      - ' &e/armazem add &f<player> &7- Adiciona um amigo.'
+      - ' &e/armazem remove &f<player> &7- Remove um amigo.'
+      - ' &e/armazem reload &7- Recarrega o plugin.'
+
+  # Permissões dos subcomandos
+  permissoes:
+    add: 'armazem.add'
+    remove: 'armazem.remove'
+    reload: 'armazem.reload'
+
+  # Colheitas aceitas no armazém com preços de venda
+  itens:
+    WHEAT:
+      nome: '&fTrigo'
+      preco: 2.50
+      tempo: 30
+    CARROT:
+      nome: '&6Cenoura'
+      preco: 3.00
+      tempo: 20
+    POTATO:
+      nome: '&eBatata'
+      preco: 2.75
+      tempo: 25
+    SUGAR_CANE:
+      nome: '&aCana-de-Açúcar'
+      preco: 1.50
+      tempo: 30
+    MELON:
+      nome: '&aMelancia'
+      preco: 1.00
+      tempo: 30
+    PUMPKIN:
+      nome: '&6Abóbora'
+      preco: 4.00
+      tempo: 30
+    NETHER_STALK:
+      nome: '&cNether Wart'
+      preco: 5.00
+      tempo: 30
+    CACTUS:
+      nome: '&aCacto'
+      preco: 2.00
+      tempo: 30
+
+  # Botão de "Vender Tudo" no GUI
+  botao-vender:
+    slot: 49
+    material: EMERALD
+    permissao: 'armazem.vendertudo'
+    nome: '&a&lVender Tudo'
+    lore:
+      - '&7Vende todos os itens'
+      - '&7do seu armazém.'
+      - ''
+      - '&eClique para vender!'
+
+  # Botão decorativo de fechar
+  botao-fechar:
+    slot: 45
+    material: BARRIER
+    nome: '&c&lFechar'
+    lore:
+      - '&7Fecha o armazém.'
